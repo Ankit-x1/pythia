@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dallas Stars Forecast — Pipeline</title>
+<style>
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#0c1718}body{display:grid;place-items:center;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.canvas{display:block;width:100vw;height:100vh}svg{font-family:inherit}.node-box{fill:#142522;stroke:#38564c;stroke-width:1.2;transition:stroke 1.1s,fill 1.1s}.node-shadow{fill:#07110f;opacity:.55}.node-top{fill:#6f9f85;opacity:.7;transition:opacity 1s}.node.active .node-box{stroke:#8bc3a1;fill:#1b342d}.node.active .node-top{opacity:1}.icon-bg{fill:#203d33;stroke:#416453;stroke-width:1}.step-no{font-size:14px;font-weight:800;letter-spacing:1.6px;fill:#a5c9b3}.step-separator{fill:#617f6f;font-size:12px}.node-title{font-size:17px;font-weight:800;letter-spacing:.35px;fill:#f2f7f2}.rule{stroke:#365348;stroke-width:1}.bullet{fill:#81b496}.node-text{font-size:15px;font-weight:500;fill:#c1d1c5}.node-label{font-size:10px;font-weight:750;letter-spacing:1.15px;fill:#759d86}.arrow-line{fill:none;stroke:#638b76;stroke-width:2;stroke-dasharray:5 5;animation:flow 1.4s linear infinite}.arrow-head{fill:none;stroke:#91bca2;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.pulse{fill:#c2f3d1;filter:url(#glow);opacity:.9}.hero-title{font-size:70px;font-weight:750;letter-spacing:-3px;fill:#f3f7f2}.hero-sub{font-size:23px;fill:#a9bdb0;font-weight:450}.eyebrow{font-size:15px;font-weight:750;letter-spacing:2.8px;fill:#91ba9f}.small{font-size:14px;letter-spacing:1.6px;font-weight:750;fill:#8eac99}.panel-title{font-size:15px;font-weight:800;letter-spacing:1.2px;fill:#dbe9de}.panel-text{font-size:19px;fill:#b5c9bb}.panel-card{fill:#122420;stroke:#314a3d;stroke-width:1}.note{font-size:15px;fill:#7f9b89}.pill{fill:#1b332a;stroke:#3b614b}.pill-text{fill:#c7e3ce;font-size:14px;font-weight:700}.detail-num{font-size:15px;fill:#8fbea0;font-weight:800}.detail-strong{fill:#eef8ef;font-weight:750}.orb{animation:breathe 5s ease-in-out infinite;transform-origin:center}.orb2{animation-delay:-2.5s}@keyframes flow{to{stroke-dashoffset:-20}}@keyframes breathe{0%,100%{opacity:.35}50%{opacity:.8}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pulse{display:none}}
+
+/* Light sage and heather-metal finish */
+body{background:#e4ebe5}.node-box{fill:#f9fbf9;stroke:#c2d0c7}.node-shadow{fill:#a8b9ae;opacity:.18}.node.active .node-box{fill:#e6f1e8;stroke:#72a187}.node-top{fill:#87ae94}.icon-bg{fill:#e6f0e9;stroke:#d1e2d6}.step-no{fill:#5b806c}.step-separator{fill:#99b2a2}.node-title{fill:#243930}.rule{stroke:#e0e9e2}.bullet{fill:#71a186}.node-text{fill:#435c50}.file-heading{font-size:10px;font-weight:800;letter-spacing:1.15px;fill:#729481}.file-text{font-size:10.5px;fill:#526c5c;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.arrow-line{stroke:#8bad99}.arrow-head{stroke:#739783}.pulse{fill:#477e60}.hero-title{fill:#23372e}.hero-sub{fill:#5c7466}.eyebrow{fill:#638371}.small{fill:#6b8c78}.panel-title{fill:#344e3f}.panel-text{fill:#526c5e}.panel-card{fill:#f5f8f5;stroke:#cad9cf}.note{fill:#6a8173}.pill{fill:#e1eee4;stroke:#bed5c4}.pill-text{fill:#4b7458}.detail-num{fill:#7aa388}.detail-strong{fill:#2f4a39}.node-label{fill:#7b9c87}
+</style>
+</head>
+<body>
+<svg class="canvas" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg">
+<title id="title">Dallas Stars forecasting project pipeline</title><desc id="desc">Seven connected steps: data sources, prepare data, check data, set goal rates, set scenarios, simulate and compare and share. Includes project method and output summary.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef4ec"/><stop offset=".55" stop-color="#e3eae3"/><stop offset="1" stop-color="#e3e6e5"/></linearGradient><radialGradient id="ambient"><stop stop-color="#a0beaa" stop-opacity=".32"/><stop offset="1" stop-color="#a0beaa" stop-opacity="0"/></radialGradient><filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8db09a" opacity=".12"/></pattern></defs>
+<rect width="1920" height="1080" fill="url(#bg)"/><ellipse class="orb" cx="1590" cy="80" rx="550" ry="450" fill="url(#ambient)"/><ellipse class="orb orb2" cx="240" cy="930" rx="450" ry="400" fill="url(#ambient)"/><rect width="1920" height="1080" fill="url(#dots)" opacity=".4"/>
+<!-- Brand and header -->
+<rect x="78" y="63" width="35" height="35" rx="9" fill="#759b85"/><path d="M87 79h16m-8-8v16" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/><text x="129" y="87" class="eyebrow">DALLAS STARS FORECAST</text><text x="1842" y="87" text-anchor="end" class="small">MATH 3315  /  SYSTEM DESIGN</text>
+<line x1="78" y1="122" x2="1842" y2="122" stroke="#cad7ce"/>
+<text x="78" y="214" class="hero-title">From hockey data to a forecast</text><text x="80" y="263" class="hero-sub">A clear path from real games to thousands of possible seasons.</text>
+<g transform="translate(1490 182)"><rect class="pill" width="352" height="52" rx="26"/><circle cx="27" cy="26" r="5" fill="#659877"/><text class="pill-text" x="44" y="31">ONE PROJECT  •  SEVEN STEPS</text></g>
+<text x="79" y="338" class="small">THE FORECASTING PIPELINE</text><text x="1841" y="338" text-anchor="end" class="small">FOLLOW THE FLOW  →</text>
+<g class="node" id="stage-0" transform="translate(78 375)">
+ <rect class="node-shadow" x="0" y="7" width="231" height="356" rx="16"/><rect class="node-box" width="231" height="356" rx="16"/>
+ <rect class="node-top" width="231" height="5" rx="2.5"/><text class="step-no" x="21" y="39">01 <tspan class="step-separator">/ 07</tspan></text>
+ <rect class="icon-bg" x="178" y="18" width="34" height="34" rx="9"/><svg x="185" y="25" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537967" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg>
+ <text class="node-title" x="21" y="99">DATA SOURCES</text><line class="rule" x1="21" y1="119" x2="210" y2="119"/>
+ <circle class="bullet" cx="24" cy="153" r="3"/><text class="node-text" x="36" y="160">NHL games &amp; scores</text>
+ <circle class="bullet" cx="24" cy="191" r="3"/><text class="node-text" x="36" y="198">Team and player data</text>
+ <circle class="bullet" cx="24" cy="229" r="3"/><text class="node-text" x="36" y="236">Hockey-Reference check</text>
+ <line class="rule" x1="21" y1="251" x2="210" y2="251"/>
+ <text class="file-heading" x="21" y="270">CODE + FILES</text>
+ <text class="file-text" x="21" y="291">fetch.py</text><text class="file-text" x="21" y="310">NHL API + Hockey-Reference</text><text class="file-text" x="21" y="329">data/raw/source_manifest.json</text></g>
+<g class="connector"><path d="M 312 522 L 331 522" class="arrow-line"/><path d="M 326 517 L 331 522 L 326 527" class="arrow-head"/><circle class="pulse" r="3"><animateMotion dur="2.6s" begin="0.0s" repeatCount="indefinite" path="M 312 522 L 331 522"/></circle></g>
+<g class="node" id="stage-1" transform="translate(335 375)">
+ <rect class="node-shadow" x="0" y="7" width="231" height="356" rx="16"/><rect class="node-box" width="231" height="356" rx="16"/>
+ <rect class="node-top" width="231" height="5" rx="2.5"/><text class="step-no" x="21" y="39">02 <tspan class="step-separator">/ 07</tspan></text>
+ <rect class="icon-bg" x="178" y="18" width="34" height="34" rx="9"/><svg x="185" y="25" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537967" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h9l5 5v13H5z"/><path d="M14 3v5h5M8 12h8M8 16h8"/></svg>
+ <text class="node-title" x="21" y="99">PREPARE DATA</text><line class="rule" x1="21" y1="119" x2="210" y2="119"/>
+ <circle class="bullet" cx="24" cy="153" r="3"/><text class="node-text" x="36" y="160">Save original responses</text>
+ <circle class="bullet" cx="24" cy="191" r="3"/><text class="node-text" x="36" y="198">Clean and organize</text>
+ <circle class="bullet" cx="24" cy="229" r="3"/><text class="node-text" x="36" y="236">Create game tables</text>
+ <line class="rule" x1="21" y1="251" x2="210" y2="251"/>
+ <text class="file-heading" x="21" y="270">CODE + FILES</text>
+ <text class="file-text" x="21" y="291">collect.py</text><text class="file-text" x="21" y="310">data/raw/</text><text class="file-text" x="21" y="329">data/processed/game_log*.csv</text></g>
+<g class="connector"><path d="M 569 522 L 588 522" class="arrow-line"/><path d="M 583 517 L 588 522 L 583 527" class="arrow-head"/><circle class="pulse" r="3"><animateMotion dur="2.6s" begin="0.32s" repeatCount="indefinite" path="M 569 522 L 588 522"/></circle></g>
+<g class="node" id="stage-2" transform="translate(592 375)">
+ <rect class="node-shadow" x="0" y="7" width="231" height="356" rx="16"/><rect class="node-box" width="231" height="356" rx="16"/>
+ <rect class="node-top" width="231" height="5" rx="2.5"/><text class="step-no" x="21" y="39">03 <tspan class="step-separator">/ 07</tspan></text>
+ <rect class="icon-bg" x="178" y="18" width="34" height="34" rx="9"/><svg x="185" y="25" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537967" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 20 5v6c0 5-3.2 8.4-8 11-4.8-2.6-8-6-8-11V5z"/><path d="m8 12 2.5 2.5L16 9"/></svg>
+ <text class="node-title" x="21" y="99">CHECK DATA</text><line class="rule" x1="21" y1="119" x2="210" y2="119"/>
+ <circle class="bullet" cx="24" cy="153" r="3"/><text class="node-text" x="36" y="160">Check game counts</text>
+ <circle class="bullet" cx="24" cy="191" r="3"/><text class="node-text" x="36" y="198">Check IDs and points</text>
+ <circle class="bullet" cx="24" cy="229" r="3"/><text class="node-text" x="36" y="236">30 / 30 checks passed¹</text>
+ <line class="rule" x1="21" y1="251" x2="210" y2="251"/>
+ <text class="file-heading" x="21" y="270">CODE + FILES</text>
+ <text class="file-text" x="21" y="291">validate.py</text><text class="file-text" x="21" y="310">data/processed/*.csv</text><text class="file-text" x="21" y="329">outputs/qa/data-validation.json</text></g>
+<g class="connector"><path d="M 826 522 L 845 522" class="arrow-line"/><path d="M 840 517 L 845 522 L 840 527" class="arrow-head"/><circle class="pulse" r="3"><animateMotion dur="2.6s" begin="0.64s" repeatCount="indefinite" path="M 826 522 L 845 522"/></circle></g>
+<g class="node" id="stage-3" transform="translate(849 375)">
+ <rect class="node-shadow" x="0" y="7" width="231" height="356" rx="16"/><rect class="node-box" width="231" height="356" rx="16"/>
+ <rect class="node-top" width="231" height="5" rx="2.5"/><text class="step-no" x="21" y="39">04 <tspan class="step-separator">/ 07</tspan></text>
+ <rect class="icon-bg" x="178" y="18" width="34" height="34" rx="9"/><svg x="185" y="25" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537967" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h17M7 16l4-5 3 2 5-7"/><circle cx="19" cy="6" r="1"/></svg>
+ <text class="node-title" x="21" y="99">SET GOAL RATES</text><line class="rule" x1="21" y1="119" x2="210" y2="119"/>
+ <circle class="bullet" cx="24" cy="153" r="3"/><text class="node-text" x="36" y="160">Scored: 3.26 per game</text>
+ <circle class="bullet" cx="24" cy="191" r="3"/><text class="node-text" x="36" y="198">Allowed: 2.61 per game</text>
+ <circle class="bullet" cx="24" cy="229" r="3"/><text class="node-text" x="36" y="236">Based on 2025–26</text>
+ <line class="rule" x1="21" y1="251" x2="210" y2="251"/>
+ <text class="file-heading" x="21" y="270">CODE + FILES</text>
+ <text class="file-text" x="21" y="291">model.py</text><text class="file-text" x="21" y="310">data/processed/game_log*.csv</text><text class="file-text" x="21" y="329">outputs/tables/diagnostics.json</text></g>
+<g class="connector"><path d="M 1083 522 L 1102 522" class="arrow-line"/><path d="M 1097 517 L 1102 522 L 1097 527" class="arrow-head"/><circle class="pulse" r="3"><animateMotion dur="2.6s" begin="0.96s" repeatCount="indefinite" path="M 1083 522 L 1102 522"/></circle></g>
+<g class="node" id="stage-4" transform="translate(1106 375)">
+ <rect class="node-shadow" x="0" y="7" width="231" height="356" rx="16"/><rect class="node-box" width="231" height="356" rx="16"/>
+ <rect class="node-top" width="231" height="5" rx="2.5"/><text class="step-no" x="21" y="39">05 <tspan class="step-separator">/ 07</tspan></text>
+ <rect class="icon-bg" x="178" y="18" width="34" height="34" rx="9"/><svg x="185" y="25" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537967" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2" fill="#ffffff"/><circle cx="15" cy="17" r="2" fill="#ffffff"/></svg>
+ <text class="node-title" x="21" y="99">SET SCENARIOS</text><line class="rule" x1="21" y1="119" x2="210" y2="119"/>
+ <circle class="bullet" cx="24" cy="153" r="3"/><text class="node-text" x="36" y="160">Start with the baseline</text>
+ <circle class="bullet" cx="24" cy="191" r="3"/><text class="node-text" x="36" y="198">Adjust scoring &amp; defense</text>
+ <circle class="bullet" cx="24" cy="229" r="3"/><text class="node-text" x="36" y="236">Test player assumptions</text>
+ <line class="rule" x1="21" y1="251" x2="210" y2="251"/>
+ <text class="file-heading" x="21" y="270">CODE + FILES</text>
+ <text class="file-text" x="21" y="291">scenarios.py + config.py</text><text class="file-text" x="21" y="310">config/scenarios.yaml</text></g>
+<g class="connector"><path d="M 1340 522 L 1359 522" class="arrow-line"/><path d="M 1354 517 L 1359 522 L 1354 527" class="arrow-head"/><circle class="pulse" r="3"><animateMotion dur="2.6s" begin="1.28s" repeatCount="indefinite" path="M 1340 522 L 1359 522"/></circle></g>
+<g class="node" id="stage-5" transform="translate(1363 375)">
+ <rect class="node-shadow" x="0" y="7" width="231" height="356" rx="16"/><rect class="node-box" width="231" height="356" rx="16"/>
+ <rect class="node-top" width="231" height="5" rx="2.5"/><text class="step-no" x="21" y="39">06 <tspan class="step-separator">/ 07</tspan></text>
+ <rect class="icon-bg" x="178" y="18" width="34" height="34" rx="9"/><svg x="185" y="25" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537967" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1" fill="currentColor"/><circle cx="16" cy="8" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="8" cy="16" r="1" fill="currentColor"/><circle cx="16" cy="16" r="1" fill="currentColor"/></svg>
+ <text class="node-title" x="21" y="99">SIMULATE</text><line class="rule" x1="21" y1="119" x2="210" y2="119"/>
+ <circle class="bullet" cx="24" cy="153" r="3"/><text class="node-text" x="36" y="160">Randomly draw goals</text>
+ <circle class="bullet" cx="24" cy="191" r="3"/><text class="node-text" x="36" y="198">Resolve ties; add points</text>
+ <circle class="bullet" cx="24" cy="229" r="3"/><text class="node-text" x="36" y="236">Repeat 10,000 seasons</text>
+ <line class="rule" x1="21" y1="251" x2="210" y2="251"/>
+ <text class="file-heading" x="21" y="270">CODE + FILES</text>
+ <text class="file-text" x="21" y="291">model.py</text><text class="file-text" x="21" y="310">config/scenarios.yaml</text><text class="file-text" x="21" y="329">outputs/tables/samples_S0.npz</text></g>
+<g class="connector"><path d="M 1597 522 L 1616 522" class="arrow-line"/><path d="M 1611 517 L 1616 522 L 1611 527" class="arrow-head"/><circle class="pulse" r="3"><animateMotion dur="2.6s" begin="1.6s" repeatCount="indefinite" path="M 1597 522 L 1616 522"/></circle></g>
+<g class="node" id="stage-6" transform="translate(1620 375)">
+ <rect class="node-shadow" x="0" y="7" width="231" height="356" rx="16"/><rect class="node-box" width="231" height="356" rx="16"/>
+ <rect class="node-top" width="231" height="5" rx="2.5"/><text class="step-no" x="21" y="39">07 <tspan class="step-separator">/ 07</tspan></text>
+ <rect class="icon-bg" x="178" y="18" width="34" height="34" rx="9"/><svg x="185" y="25" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537967" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h17M8 17v-5M12 17V7M16 17v-8M20 17v-3"/></svg>
+ <text class="node-title" x="21" y="99">COMPARE &amp; SHARE</text><line class="rule" x1="21" y1="119" x2="210" y2="119"/>
+ <circle class="bullet" cx="24" cy="153" r="3"/><text class="node-text" x="36" y="160">Compare with past years</text>
+ <circle class="bullet" cx="24" cy="191" r="3"/><text class="node-text" x="36" y="198">Test on a real season</text>
+ <circle class="bullet" cx="24" cy="229" r="3"/><text class="node-text" x="36" y="236">Save charts and results</text>
+ <line class="rule" x1="21" y1="251" x2="210" y2="251"/>
+ <text class="file-heading" x="21" y="270">CODE + FILES</text>
+ <text class="file-text" x="21" y="291">backtest.py + figures.py</text><text class="file-text" x="21" y="310">pipeline.py + summary.py</text><text class="file-text" x="21" y="329">outputs/figures/ + tables/</text></g>
+<!-- Supporting details -->
+<g transform="translate(78 768)"><rect class="panel-card" width="550" height="177" rx="15"/><text class="detail-num" x="24" y="36">01</text><text class="panel-title" x="65" y="36">INPUTS &amp; QUALITY</text><text class="panel-text" x="24" y="81">NHL data + independent cross-check</text><text class="panel-text" x="24" y="116">Clean tables checked before modeling</text><text class="node-label" x="24" y="152">CHECK DATA AGAIN IF INPUTS CHANGE</text></g>
+<g transform="translate(647 768)"><rect class="panel-card" width="592" height="177" rx="15"/><text class="detail-num" x="24" y="36">02</text><text class="panel-title" x="65" y="36">MODEL &amp; SIMULATION</text><text class="panel-text" x="24" y="81"><tspan class="detail-strong">Poisson:</tspan> a way to model goal counts</text><text class="panel-text" x="24" y="116"><tspan class="detail-strong">Monte Carlo:</tspan> repeat many possible seasons</text><text class="node-label" x="24" y="152">82 GAMES × 10,000 SEASONS PER CASE</text></g>
+<g transform="translate(1258 768)"><rect class="panel-card" width="584" height="177" rx="15"/><text class="detail-num" x="24" y="36">03</text><text class="panel-title" x="65" y="36">RESULTS &amp; REVIEW</text><text class="panel-text" x="24" y="81">Charts, tables, and saved results</text><text class="panel-text" x="24" y="116">Compare with a past season</text><text class="node-label" x="24" y="152">8 ORIGINAL PROJECT FIGURES</text></g>
+<line x1="78" y1="983" x2="1842" y2="983" stroke="#cad7ce"/><text class="note" x="78" y="1019">Python files are in src/stars_forecast/  ·  ¹ 30 / 30 data checks in the reference run.</text><text class="note" x="1842" y="1019" text-anchor="end">A repeatable model is not a guarantee of future results.</text>
+</svg>
+<script>
+// A gentle highlight follows the arrows; the diagram remains readable without JavaScript.
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const nodes = Array.from(document.querySelectorAll('.node'));
+  let current = 0;
+  function advance() { nodes.forEach((node, i) => node.classList.toggle('active', i === current)); current = (current + 1) % nodes.length; }
+  advance(); setInterval(advance, 2400);
+}
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62c115cab0537fa',t:'MTc5NjA2NDk0MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62c115cab0537fa',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
