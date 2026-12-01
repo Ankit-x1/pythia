@@ -18,6 +18,4 @@ data/raw/
 .DS_Store
 Thumbs.db
 
-# Private working notes kept local
-docs/progress.md
 
